@@ -1,6 +1,7 @@
 {
   "name": "Cat Survivors",
   "short_name": "Cat Survivors",
+  "description": "Survive waves of pests as a cat in this arena shooter.",
   "start_url": "./cat-survivors-v2.html",
   "display": "fullscreen",
   "orientation": "landscape",
